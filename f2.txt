@@ -1,0 +1,6 @@
+777
+#repetition of num 7
+999
+#repetition of num 9
+111111
+#repetition of num 11
